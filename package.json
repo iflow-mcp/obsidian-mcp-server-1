@@ -1,5 +1,5 @@
 {
-  "name": "obsidian-mcp-server",
+  "name": "@iflow-mcp/obsidian-mcp-server",
   "version": "1.0.0",
   "description": "MCP server for Obsidian with local/remote vault support and advanced knowledge features",
   "type": "module",
